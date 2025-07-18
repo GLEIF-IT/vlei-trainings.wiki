@@ -1,5 +1,3 @@
-# vLEI Glossary
-
 ## A
 ACDC (Authentic Chained Data Container)
 KERI's native format for Verifiable Credentials (VCs). ACDCs are tamper-evident digital containers for claims or attributes issued by one Autonomic Identifier (AID) to another. They are defined by Schemas, identified by Self-Addressing Identifiers (SAIDs), and can be cryptographically linked together via Edges to form verifiable chains of evidence. The status of an ACDC (e.g., issued, revoked) is tracked in a Transaction Event Log (TEL), which is anchored to the issuer's Key Event Log (KEL).
